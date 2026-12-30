@@ -1,5 +1,5 @@
 ---
-name: tabelki-odmiany
+name: odmiana-czasownikow
 description: Builds an interactive verb conjugation drill (fill-in tables checked cell by cell) for any language and tense, from the user's own notes or a level they choose.
 ---
 
